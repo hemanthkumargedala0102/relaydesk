@@ -1,0 +1,7 @@
+[
+  {"reference":"SV-1042","customer":"Orchid Cafe","site":"Indiranagar","asset":"Commercial refrigerator","status":"open","coverage":"contract"},
+  {"reference":"SV-2087","customer":"Mango House","site":"Whitefield","asset":"Water purifier","status":"open","coverage":"standard"},
+  {"reference":"SV-3150","customer":"Northline Studio","site":"Koramangala","asset":"Air conditioner","status":"completed","coverage":"unknown"},
+  {"reference":"SV-4421","customer":"Blue Fern Bakery","site":"HSR Layout","asset":"Inverter","status":"open","coverage":"contract"},
+  {"reference":"SV-5066","customer":"Juniper Hotel","site":"Jayanagar","asset":"Commercial oven","status":"open","coverage":"standard"}
+]

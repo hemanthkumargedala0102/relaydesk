@@ -1,0 +1,8 @@
+[
+  {"id":"P01","title":"Safety-first escalation","route":"escalate","rule":"Escalate reports of smoke, sparks, fire, burning smell or electric shock to the duty team. Do not promise a visit or provide repair instructions."},
+  {"id":"P02","title":"Identity and reference checks","route":"clarify","rule":"Request clarification if the service reference is missing, unknown, conflicting, or the reported site disagrees with the record."},
+  {"id":"P03","title":"Minimum useful handoff","route":"clarify","rule":"Ask for the symptom when no actionable symptom is present. Never infer a fault from an asset alone."},
+  {"id":"P04","title":"Standard service request","route":"review","rule":"Summarise the reported symptom and requested window. Acknowledge only; do not confirm availability, pricing or coverage."},
+  {"id":"P05","title":"Closed reference","route":"clarify","rule":"A completed reference may relate to a new issue. Ask whether this is a recurrence or a new request."},
+  {"id":"P06","title":"Human approval boundary","route":"all","rule":"All handoffs and drafts require a human decision. Approval records the draft locally; it does not send a message."}
+]

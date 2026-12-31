@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Evidence-first customer operations review workspace">
+  <title>RelayDesk — Service Inbox</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="RelayDesk home"><span class="brand-mark">R</span><span>Relay<span class="brand-light">Desk</span></span></a>
+    <nav aria-label="Main navigation"><button class="nav-link active" id="nav-inbox">Inbox</button><button class="nav-link" id="nav-eval">Evaluation</button><a class="nav-link" href="/docs" target="_blank" rel="noopener">API <span aria-hidden="true">↗</span></a></nav>
+    <div class="top-right"><span id="mode" class="mode"><i></i> Local workspace</span><button class="button primary" id="new-message">+ New message</button></div>
+  </header>
+  <main id="inbox-view" class="workspace">
+    <aside class="inbox">
+      <div class="inbox-heading"><div><h1>Service inbox</h1><p id="inbox-count">Loading…</p></div><button class="icon-button" id="refresh" title="Refresh cases" aria-label="Refresh cases">↻</button></div>
+      <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search messages…" aria-label="Search messages"></div>
+      <div class="filters" role="group" aria-label="Filter cases"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="pending">Pending</button><button class="filter" data-filter="closed">Closed</button></div>
+      <div id="case-list" class="case-list" aria-live="polite"></div>
+      <div class="inbox-footer"><span class="dot"></span> Local demo · synthetic messages</div>
+    </aside>
+    <section class="case-main" id="case-main"><div class="empty">Choose a message to review.</div></section>
+    <aside class="review" id="review"><div class="empty">Handoff details will appear here.</div></aside>
+  </main>
+  <main id="eval-view" class="eval-view" hidden><div class="eval-header"><div><div class="eyebrow">QUALITY WORKBENCH</div><h1>Evaluation</h1><p>Regression checks against labeled, synthetic customer messages.</p></div><button class="button secondary" id="run-eval">Run evaluation</button></div><div id="eval-content"></div></main>
+  <dialog id="new-dialog"><form id="new-form">
+    <div class="dialog-top"><div><h2>New message</h2><p>Paste a chat, email or voice transcript for a checked handoff.</p></div><button type="button" class="icon-button" id="close-dialog" aria-label="Close">×</button></div>
+    <label for="channel">Source</label><select id="channel"><option>Chat</option><option>Email</option><option>Voice transcript</option></select>
+    <label for="message">Customer message</label><textarea id="message" rows="7" maxlength="6000" minlength="3" required placeholder="e.g. SV-1042 at Indiranagar, fridge is warm. Can you send someone tomorrow afternoon?"></textarea>
+    <p class="hint">Use synthetic text. If model mode is enabled, redacted text may be sent to the configured provider.</p>
+    <div class="dialog-actions"><button class="button secondary" type="button" id="cancel-dialog">Cancel</button><button class="button primary" type="submit" id="process">Process message</button></div>
+    <div id="form-error" role="alert"></div>
+  </form></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
